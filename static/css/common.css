@@ -1,0 +1,22 @@
+.NavMenu {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    background-color: #6A00FF;
+    padding: 1vw;
+
+}
+
+.NavMenu a {
+    background-color:#1A1A22;
+    color:white;
+    text-decoration: none;
+    font-size: 1.5vw;
+}
+
+.CommentContainer {
+    background-color: #1A1A22;
+    color: white;
+    width: 20vw;
+    height: 20vh;
+}

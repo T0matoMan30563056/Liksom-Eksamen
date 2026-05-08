@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="/static/css/common.css">
+            <title>Gramsta</title>
+        </head>
+    <body>
+        
+        {% if comments %}
+            {% for c in comments %}
+            <div class="CommentContainer">
+                <h4>{{ c[1] }}</h4>
+                <p>{{ c[2] }}</p>
+                <p>{{ c[3] }}</p>
+            </div>
+            {% endfor %}
+        {% else %}
+        <p>No comments yet. Be the first!</p>
+        {% endif %}
+        
+        <div class="NavMenu">
+            <a href="/CommentPage">comment</a>
+            <a href="/Profile">profile</a>
+        </div>
+    </body>
+</html>
